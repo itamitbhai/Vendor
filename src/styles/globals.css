@@ -1,0 +1,136 @@
+/* src/styles/globals.css */
+
+/* Reset / base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #050816;
+  --bg-soft: #0b1020;
+  --bg-card: #0f172a;
+  --bg-card-soft: #111827;
+  --border-subtle: rgba(148, 163, 184, 0.3);
+  --accent: #4f46e5;
+  --accent-soft: rgba(79, 70, 229, 0.1);
+  --accent-2: #0ea5e9;
+  --text: #e5e7eb;
+  --text-soft: #9ca3af;
+  --danger: #f97373;
+  --success: #22c55e;
+  --warning: #facc15;
+  --radius-lg: 18px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --shadow-soft: 0 20px 40px rgba(15, 23, 42, 0.45);
+  --shadow-subtle: 0 10px 25px rgba(15, 23, 42, 0.3);
+  --gradient-primary: linear-gradient(135deg, #4f46e5, #0ea5e9);
+  --gradient-card: radial-gradient(circle at top, rgba(79, 70, 229, 0.25), transparent 60%),
+    radial-gradient(circle at bottom, rgba(14, 165, 233, 0.25), transparent 55%);
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top, #111827, #020617 60%);
+  color: var(--text);
+}
+
+/* Layout shell */
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(56, 189, 248, 0.16), transparent 55%),
+    radial-gradient(circle at bottom, rgba(129, 140, 248, 0.18), transparent 55%);
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 16px 16px 16px 0;
+}
+
+.app-content {
+  flex: 1;
+  margin-top: 12px;
+  border-radius: 24px;
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  box-shadow: var(--shadow-soft);
+  padding: 18px;
+  overflow: auto;
+}
+
+/* Simple utilities */
+
+.muted {
+  color: var(--text-soft);
+  font-size: 13px;
+}
+
+.text-xs {
+  font-size: 12px;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.gap-2 {
+  gap: 8px;
+}
+.gap-3 {
+  gap: 12px;
+}
+.gap-4 {
+  gap: 16px;
+}
+
+.mt-2 {
+  margin-top: 8px;
+}
+.mt-3 {
+  margin-top: 12px;
+}
+.mt-4 {
+  margin-top: 16px;
+}
+
+.grid {
+  display: grid;
+}
+
+/* Responsive tweaks */
+
+@media (max-width: 1024px) {
+  .app-shell {
+    flex-direction: column;
+  }
+
+  .app-main {
+    padding: 12px;
+  }
+
+  .app-content {
+    border-radius: 18px;
+  }
+}
